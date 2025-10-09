@@ -4,6 +4,4 @@ examen_2 = float(input("Ingrese la nota del segundo examen: "))
 promedio = (examen_1 + examen_2) / 2
 aprobo = promedio >= 6
 print(f"¿{nombre_alumno} aprobó la materia? {aprobo}")
-
-nombre = 90
  
